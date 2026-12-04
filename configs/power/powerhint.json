@@ -1931,7 +1931,7 @@
         {
             "PowerHint": "EXPENSIVE_RENDERING",
             "Node": "GpuMinFreq",
-            "Value": "500000000",
+            "Value": "816000000",
             "Duration": 0
         },
         {
