@@ -312,14 +312,13 @@ PRODUCT_COPY_FILES += \
 # Overlay
 PRODUCT_PACKAGES += \
     DeviceAsWebcamResCommon \
-    FrameworksOverlay \
-    LineageApertureAppOverlay \
-    LineageSdkOverlay \
+    FrameworksResCommon \
+    LineageApertureAppCommon \
+    LineageSdkCommon \
     SettingsResCommon \
-    SystemUIOverlay \
-    TelephonyOverlay \
-    TelephonyProductOverlay \
-    WifiOverlay
+    SystemUIResCommon \
+    TelephonyResCommon \
+    WifiResCommon
 
 ifeq ($(findstring adrastea,$(TARGET_WIFI_VARIANTS)),)
 PRODUCT_PACKAGES += \
