@@ -55,3 +55,10 @@ mm.zram.maintenance.periodic_delay_seconds=86400
 
 # Media
 media.stagefright.audio.deep=false
+
+# USAP
+dalvik.vm.usap_pool_enabled=true
+dalvik.vm.usap_pool_size_min=1
+dalvik.vm.usap_pool_size_max=5
+dalvik.vm.usap_refill_threshold=1
+dalvik.vm.usap_pool_refill_delay_ms=3000
